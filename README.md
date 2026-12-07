@@ -51,7 +51,7 @@ only its own records.
 
   Backend                 Node.js + Express.js    REST API
 
-  Language                JavaScript initially    Backend implementation
+  Language                TypeScript (ES modules) Frontend and backend
 
   ORM                     Prisma                  Schema, migrations, and
                                                   database access
